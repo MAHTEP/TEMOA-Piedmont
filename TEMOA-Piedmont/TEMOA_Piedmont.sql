@@ -171,7 +171,7 @@ INSERT INTO "commodity" VALUES('IND_OTH','d','Other industries','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_NEU','d','Industrial and other non-energy uses','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_NSP','d','Other non-specified','PJ');
 INSERT INTO "commodity" VALUES('IND_MD','a','Machine drive','PJ');
-INSERT INTO "commodity" VALUES('IND_SB','a','Steam boiler','PJ');
+INSERT INTO "commodity" VALUES('IND_SB','wa','Steam boiler','PJ');
 INSERT INTO "commodity" VALUES('IND_BFG','a','Blast furnace gas','PJ');
 INSERT INTO "commodity" VALUES('IND_BIO','a','Biofuels','PJ');
 INSERT INTO "commodity" VALUES('IND_COA','a','Coal','PJ');
@@ -207,7 +207,7 @@ INSERT INTO "commodity" VALUES('IND_CH_FS_MTH','a','Chemical - Feedstock - Metha
 INSERT INTO "commodity" VALUES('IND_CH_FS_NAP','a','Chemical - Feedstock - Naphtha','PJ');
 INSERT INTO "commodity" VALUES('IND_CH_FS_NGA','a','Chemical - Feedstock - Natural gas','PJ');
 INSERT INTO "commodity" VALUES('IND_CH_OTH','a','Chemical - Other energy use','PJ');
-INSERT INTO "commodity" VALUES('IND_CH_SB','a','Chemical - Steam boiler','PJ');
+INSERT INTO "commodity" VALUES('IND_CH_SB','wa','Chemical - Steam boiler','PJ');
 INSERT INTO "commodity" VALUES('IND_IS_BOF','a','BOF steel','Mt');
 INSERT INTO "commodity" VALUES('IND_IS_EAF','a','EAF steel','Mt');
 INSERT INTO "commodity" VALUES('MAT_BFS','s','Blast furnace slag','PJ');
@@ -244,7 +244,7 @@ INSERT INTO "commodity" VALUES('IND_PP_MD','a','Pulp and paper - Machine drive',
 INSERT INTO "commodity" VALUES('IND_PP_OTH','a','Pulp and paper - Other energy use','PJ');
 INSERT INTO "commodity" VALUES('IND_PP_PH','a','Pulp and paper - Process heat','PJ');
 INSERT INTO "commodity" VALUES('IND_PP_DH','a','Pulp and paper - Direct heat','PJ');
-INSERT INTO "commodity" VALUES('IND_PP_SB','a','Pulp and paper - Steam boiler','PJ');
+INSERT INTO "commodity" VALUES('IND_PP_SB','wa','Pulp and paper - Steam boiler','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_MD','a','Other industries - Machine drive','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_OTH','a','Other industries - Other','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_PH','a','Other industries - Process heat','PJ');
@@ -354,7 +354,7 @@ CREATE TABLE technology (
     description  TEXT
 );
 INSERT INTO "technology" VALUES('DMY_WAT_TECH','p','IND','',NULL,0,0,0,0,0,0,0,0,'Dummy technology to produce DMY_WAT_OUT');
-INSERT INTO "technology" VALUES('UPS_DMY_HET','p','UPS','',NULL,0,0,0,0,0,0,0,0,'Dummy technology to produce HET');
+INSERT INTO "technology" VALUES('UPS_DMY_HET','p','UPS','',NULL,1,0,0,0,0,0,0,0,'Dummy technology to produce HET');
 INSERT INTO "technology" VALUES('TRA_FT_DST','p','TRA','',NULL,0,1,0,0,0,0,0,0,'Fuel technology - Diesel');
 INSERT INTO "technology" VALUES('TRA_FT_ELC','p','TRA','',NULL,0,0,0,0,0,0,0,0,'Fuel technology - Electricity');
 INSERT INTO "technology" VALUES('TRA_FT_GSL','p','TRA','',NULL,0,1,0,0,0,0,0,0,'Fuel technology - Gasoline');
@@ -1048,10 +1048,10 @@ CREATE TABLE time_of_day (
     notes    TEXT,
     CHECK(hours > 0)
 );
-INSERT INTO "time_of_day" VALUES(1,'afternoon',5.0,NULL);
+INSERT INTO "time_of_day" VALUES(1,'night',8.0,NULL);
 INSERT INTO "time_of_day" VALUES(2,'morning',5.0,NULL);
-INSERT INTO "time_of_day" VALUES(3,'night',8.0,NULL);
-INSERT INTO "time_of_day" VALUES(4,'noon',6.0,NULL);
+INSERT INTO "time_of_day" VALUES(3,'noon',6.0,NULL);
+INSERT INTO "time_of_day" VALUES(4,'afternoon',5.0,NULL);
 
 CREATE TABLE time_season (
     sequence         INTEGER UNIQUE,
@@ -1060,10 +1060,10 @@ CREATE TABLE time_season (
     notes            TEXT,
     CHECK(segment_fraction >= 0 AND segment_fraction <= 1)
 );
-INSERT INTO "time_season" VALUES(1,'fall',0.252,NULL);
+INSERT INTO "time_season" VALUES(1,'winter',0.2466,NULL);
 INSERT INTO "time_season" VALUES(2,'spring',0.2492,NULL);
 INSERT INTO "time_season" VALUES(3,'summer',0.252,NULL);
-INSERT INTO "time_season" VALUES(4,'winter',0.2466,NULL);
+INSERT INTO "time_season" VALUES(4,'fall',0.252,NULL);
 
 CREATE TABLE capacity_factor_process (
     region  TEXT,
@@ -6522,7 +6522,7 @@ CREATE TABLE operator (
 );
 INSERT INTO "operator" VALUES('le','less-than-or-equal (≤)');
 INSERT INTO "operator" VALUES('ge','greater-than-or-equal (≥)');
-INSERT INTO "operator" VALUES('eq','equal (=)');
+INSERT INTO "operator" VALUES('e','equal (=)');
 
 CREATE TABLE limit_activity (
     region       TEXT,
