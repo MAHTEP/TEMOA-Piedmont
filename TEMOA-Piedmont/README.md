@@ -10,7 +10,7 @@ Ensure you have the **temoa virtual environment** installed and activated in the
 
 ## Repository Content
 
-The repository includes the SQL codes of the models, together with their associated SQLite databases. Each model is generated, preprocessed, and postprocessed with the same algorithms described in this guide, simply by listing their names in the generator script.
+The repository includes the SQL codes of the models. The SQLite databases and results are **not** included: generate each database from its SQL code with the [Database Generator](#database-generator), then solve it with TEMOA to obtain the results. Each model is generated, preprocessed, and postprocessed with the same algorithms described in this guide, simply by listing their names in the generator script.
 
 - **TEMOA_Piedmont** represents the energy system of the Piedmont region with a single spatial region (`PIE`) and a time horizon from 2011 to 2050.
 - **TEMOA_Piedmont_Water** extends TEMOA_Piedmont with the water sector (raw and drinking water supply, water uses of the agriculture, civil, commercial, industrial, residential, and power sectors, and wastewater), with the same spatial region and time horizon.
@@ -279,7 +279,7 @@ python database_postprocessing.py
 
 ## Troubleshooting
 
-- **Database Connection Errors:** Ensure the `.sqlite` files listed in `file` exist; relative paths are resolved from the folder the script is run from.
+- **Database Connection Errors:** Ensure the `.sqlite` files listed in `file` exist (they are not included in the repository and must be generated and solved first); relative paths are resolved from the folder the script is run from.
 - **No Scenarios Found:** Ensure the database has been solved with TEMOA, so that `output_objective` contains at least one scenario.
 - **No Data Found:** Ensure `tech_list`, the commodity lists, and `regions_list` are correctly specified, and that the corresponding outputs are set to `True` in `result_set`.
 - **Dummy Imports Detected:** The model is using dummy/backstop technologies to meet some demand or constraint; check the `check_dummies` sheet.

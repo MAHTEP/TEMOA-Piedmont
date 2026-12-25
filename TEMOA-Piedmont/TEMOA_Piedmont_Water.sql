@@ -78,7 +78,7 @@ INSERT INTO "commodity" VALUES('OTH_DWAT_D','d','Other drinking water demands','
 INSERT INTO "commodity" VALUES('OTH_WWT','a','Other urban wastewater','Mm3');
 INSERT INTO "commodity" VALUES('URB_WWT','a','Urban wastewater - out of buildings','Mm3');
 INSERT INTO "commodity" VALUES('WAT_WWT','a','Wastewater - inside WWTP','Mm3');
-INSERT INTO "commodity" VALUES('DMY_OUT','d','Dummy output commodity-no cost','DMY_OUT');
+INSERT INTO "commodity" VALUES('DMY_OUT','wa','Dummy output commodity-no cost','DMY_OUT');
 INSERT INTO "commodity" VALUES('DMY_FLW','a','Dummy Physical commodity-high cost','PJ');
 INSERT INTO "commodity" VALUES('TRA_AVI','d','Aviation','PJ');
 INSERT INTO "commodity" VALUES('TRA_ROA_BUS','d','Buses','Bvkm');
@@ -232,7 +232,7 @@ INSERT INTO "commodity" VALUES('IND_OTH','d','Other industries','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_NEU','d','Industrial and other non-energy uses','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_NSP','d','Other non-specified','PJ');
 INSERT INTO "commodity" VALUES('IND_MD','a','Machine drive','PJ');
-INSERT INTO "commodity" VALUES('IND_SB','a','Steam boiler','PJ');
+INSERT INTO "commodity" VALUES('IND_SB','wa','Steam boiler','PJ');
 INSERT INTO "commodity" VALUES('IND_BFG','a','Blast furnace gas','PJ');
 INSERT INTO "commodity" VALUES('IND_BIO','a','Biofuels','PJ');
 INSERT INTO "commodity" VALUES('IND_COA','a','Coal','PJ');
@@ -268,7 +268,7 @@ INSERT INTO "commodity" VALUES('IND_CH_FS_MTH','a','Chemical - Feedstock - Metha
 INSERT INTO "commodity" VALUES('IND_CH_FS_NAP','a','Chemical - Feedstock - Naphtha','PJ');
 INSERT INTO "commodity" VALUES('IND_CH_FS_NGA','a','Chemical - Feedstock - Natural gas','PJ');
 INSERT INTO "commodity" VALUES('IND_CH_OTH','a','Chemical - Other energy use','PJ');
-INSERT INTO "commodity" VALUES('IND_CH_SB','a','Chemical - Steam boiler','PJ');
+INSERT INTO "commodity" VALUES('IND_CH_SB','wa','Chemical - Steam boiler','PJ');
 INSERT INTO "commodity" VALUES('IND_IS_BOF','a','BOF steel','Mt');
 INSERT INTO "commodity" VALUES('IND_IS_EAF','a','EAF steel','Mt');
 INSERT INTO "commodity" VALUES('MAT_BFS','s','Blast furnace slag','PJ');
@@ -305,7 +305,7 @@ INSERT INTO "commodity" VALUES('IND_PP_MD','a','Pulp and paper - Machine drive',
 INSERT INTO "commodity" VALUES('IND_PP_OTH','a','Pulp and paper - Other energy use','PJ');
 INSERT INTO "commodity" VALUES('IND_PP_PH','a','Pulp and paper - Process heat','PJ');
 INSERT INTO "commodity" VALUES('IND_PP_DH','a','Pulp and paper - Direct heat','PJ');
-INSERT INTO "commodity" VALUES('IND_PP_SB','a','Pulp and paper - Steam boiler','PJ');
+INSERT INTO "commodity" VALUES('IND_PP_SB','wa','Pulp and paper - Steam boiler','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_MD','a','Other industries - Machine drive','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_OTH','a','Other industries - Other','PJ');
 INSERT INTO "commodity" VALUES('IND_OTH_PH','a','Other industries - Process heat','PJ');
@@ -444,8 +444,7 @@ INSERT INTO "technology" VALUES('POW_WT_E','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'P
 INSERT INTO "technology" VALUES('CIV_WT_E','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'Civil water technology');
 INSERT INTO "technology" VALUES('IND_WT_E','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'Industrial water technology');
 INSERT INTO "technology" VALUES('POT_WT_E','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'Drinking purposes water technology');
-INSERT INTO "technology" VALUES('DMY_TECH','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'Dummy technology to produce DMY_OUT');
-INSERT INTO "technology" VALUES('DMY_TECH_WAT','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'Dummy technology to produce DMY_FLW');
+INSERT INTO "technology" VALUES('DMY_TECH_WAT','p','WUPS','',NULL,1,1,0,0,0,0,0,0,'Dummy technology to produce DMY_FLW');
 INSERT INTO "technology" VALUES('ELC_WAT_TECH','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'technologies consuming water in power sector');
 INSERT INTO "technology" VALUES('HYD_POW_WT_E','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'Technology to collect water from hydropower plants');
 INSERT INTO "technology" VALUES('WAT_WTP_E','p','WDT','',NULL,0,1,0,0,0,0,0,0,'Water potabilisation utilities');
@@ -471,7 +470,7 @@ INSERT INTO "technology" VALUES('WAT_SWWTP_MED','p','WWT','',NULL,0,1,0,0,0,0,0,
 INSERT INTO "technology" VALUES('WAT_SWWTP_SML','p','WWT','',NULL,0,1,0,0,0,0,0,0,'Secondary wastewater treatment plant PE<2k100k');
 INSERT INTO "technology" VALUES('WAT_SEW_E','p','WWT','',NULL,0,1,0,0,0,0,0,0,'Sectors sewer lines');
 INSERT INTO "technology" VALUES('WAT_WWS_E','p','WWT','',NULL,0,1,0,0,0,0,0,0,'Urban sewer lines');
-INSERT INTO "technology" VALUES('UPS_DMY_HET','p','UPS','',NULL,0,0,0,0,0,0,0,0,'Dummy technology to produce HET');
+INSERT INTO "technology" VALUES('UPS_DMY_HET','p','UPS','',NULL,1,0,0,0,0,0,0,0,'Dummy technology to produce HET');
 INSERT INTO "technology" VALUES('ELC_FT_WRR','p','IND','',NULL,0,1,0,0,0,0,0,0,'Fuel tehnology of Electricity for Acqua, reti fognarie, Rifiuti e Risanamento');
 INSERT INTO "technology" VALUES('ELC_WT_TECH','p','WUPS','',NULL,0,1,0,0,0,0,0,0,'Electricity for water sector technologies');
 INSERT INTO "technology" VALUES('TRA_FT_DST','p','TRA','',NULL,0,1,0,0,0,0,0,0,'Fuel technology - Diesel');
@@ -1167,10 +1166,10 @@ CREATE TABLE time_of_day (
     notes    TEXT,
     CHECK(hours > 0)
 );
-INSERT INTO "time_of_day" VALUES(1,'afternoon',5.0,NULL);
+INSERT INTO "time_of_day" VALUES(1,'night',8.0,NULL);
 INSERT INTO "time_of_day" VALUES(2,'morning',5.0,NULL);
-INSERT INTO "time_of_day" VALUES(3,'night',8.0,NULL);
-INSERT INTO "time_of_day" VALUES(4,'noon',6.0,NULL);
+INSERT INTO "time_of_day" VALUES(3,'noon',6.0,NULL);
+INSERT INTO "time_of_day" VALUES(4,'afternoon',5.0,NULL);
 
 CREATE TABLE time_season (
     sequence         INTEGER UNIQUE,
@@ -1179,10 +1178,10 @@ CREATE TABLE time_season (
     notes            TEXT,
     CHECK(segment_fraction >= 0 AND segment_fraction <= 1)
 );
-INSERT INTO "time_season" VALUES(1,'fall',0.252,NULL);
+INSERT INTO "time_season" VALUES(1,'winter',0.2466,NULL);
 INSERT INTO "time_season" VALUES(2,'spring',0.2492,NULL);
 INSERT INTO "time_season" VALUES(3,'summer',0.252,NULL);
-INSERT INTO "time_season" VALUES(4,'winter',0.2466,NULL);
+INSERT INTO "time_season" VALUES(4,'fall',0.252,NULL);
 
 CREATE TABLE capacity_factor_process (
     region  TEXT,
@@ -2823,20 +2822,6 @@ INSERT INTO "demand" VALUES('PIE',2011,'AGR_RWAT_D',3.03E+02,'Mm3','Agriculture 
 INSERT INTO "demand" VALUES('PIE',2011,'IND_DWAT_D',2.37E+01,'Mm3','Industrial drinking water demand');
 INSERT INTO "demand" VALUES('PIE',2011,'IND_RWAT_D',7.46E+01,'Mm3','Industrial raw water demand');
 INSERT INTO "demand" VALUES('PIE',2011,'OTH_DWAT_D',2.69E+01,'Mm3','Other water uses demand');
-INSERT INTO "demand" VALUES('PIE',2012,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2013,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2014,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2015,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2017,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2019,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2020,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2021,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2023,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2025,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2030,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2035,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2040,'DMY_OUT',1E8,'DMY_OUT','');
-INSERT INTO "demand" VALUES('PIE',2050,'DMY_OUT',1E8,'DMY_OUT','');
 INSERT INTO "demand" VALUES('PIE',2012,'AGR_DWAT_D',3.835,'Mm3','');
 INSERT INTO "demand" VALUES('PIE',2013,'AGR_DWAT_D',3.886,'Mm3','');
 INSERT INTO "demand" VALUES('PIE',2014,'AGR_DWAT_D',3.876,'Mm3','');
@@ -3305,7 +3290,6 @@ INSERT INTO "efficiency" VALUES('PIE','ELC_WWT','WAT_SWWTP_MED',2011,'DMY_OUT',9
 INSERT INTO "efficiency" VALUES('PIE','WAT_WWT','WAT_SWWTP_MED',2011,'DMY_OUT',9.49E-01,'DMY_OUT/(Mm3)','');
 INSERT INTO "efficiency" VALUES('PIE','ELC_WWT','WAT_SWWTP_SML',2011,'DMY_OUT',9.49E-01,'DMY_OUT/(PJ)','');
 INSERT INTO "efficiency" VALUES('PIE','WAT_WWT','WAT_SWWTP_SML',2011,'DMY_OUT',9.49E-01,'DMY_OUT/(Mm3)','');
-INSERT INTO "efficiency" VALUES('PIE','ethos','DMY_TECH',2012,'DMY_OUT',1.00,'DMY_OUT/(ethos)','');
 INSERT INTO "efficiency" VALUES('PIE','ethos','DMY_TECH_WAT',2012,'DMY_FLW',1.00,'PJ/(ethos)','');
 INSERT INTO "efficiency" VALUES('PIE','OIL_DST','TRA_FT_DST',2011,'TRA_DSL',1.0,'PJ/(PJ)','PJ/PJ');
 INSERT INTO "efficiency" VALUES('PIE','OIL_DST','TRA_FT_DST',2012,'TRA_DSL',1.0,'PJ/(PJ)','PJ/PJ');
@@ -7674,7 +7658,7 @@ CREATE TABLE operator (
 );
 INSERT INTO "operator" VALUES('le','less-than-or-equal (≤)');
 INSERT INTO "operator" VALUES('ge','greater-than-or-equal (≥)');
-INSERT INTO "operator" VALUES('eq','equal (=)');
+INSERT INTO "operator" VALUES('e','equal (=)');
 
 CREATE TABLE limit_activity (
     region       TEXT,
