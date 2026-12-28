@@ -8629,7 +8629,9 @@ INSERT INTO "limit_activity_share" VALUES('PIE',2012,'COM_WH_ELC_GRP','COM_WH_GR
 INSERT INTO "limit_activity_share" VALUES('PIE',2012,'COM_CK_BIO_GRP','COM_CK_GRP','ge',0.00,'');
 INSERT INTO "limit_activity_share" VALUES('PIE',2012,'COM_CK_ELC_GRP','COM_CK_GRP','ge',0.15,'');
 INSERT INTO "limit_activity_share" VALUES('PIE',2021,'IND_STM_NGA_GRP','IND_STM_GRP','ge',0.85,'');
+INSERT INTO "limit_activity_share" VALUES('PIE',2050,'IND_STM_NGA_GRP','IND_STM_GRP','ge',0.00,'');
 INSERT INTO "limit_activity_share" VALUES('PIE',2021,'IND_OTH_PH_NGA_GRP','IND_OTH_PH_GRP','ge',0.90,'');
+INSERT INTO "limit_activity_share" VALUES('PIE',2050,'IND_OTH_PH_NGA_GRP','IND_OTH_PH_GRP','ge',0.00,'');
 INSERT INTO "limit_activity_share" VALUES('PIE',2012,'COM_WH_HET_GRP','COM_WH_GRP','le',0.10,'');
 INSERT INTO "limit_activity_share" VALUES('PIE',2050,'COM_WH_HET_GRP','COM_WH_GRP','le',0.15,'');
 INSERT INTO "limit_activity_share" VALUES('PIE',2012,'COM_CK_BIO_GRP','COM_CK_GRP','le',0.05,'');
